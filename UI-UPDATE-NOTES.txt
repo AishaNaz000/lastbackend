@@ -1,0 +1,18 @@
+SAHULAT UI UPGRADE
+- Premium animated dark UI with cyan/violet/pink accents.
+- Photo-led service cards with hover effects and responsive layout.
+- Expanded catalogue to 24 service types; run backend `npm run seed` once.
+- Existing API routes, MongoDB config module, and .env files are preserved.
+- Booking status refresh remains polling-based; no Socket.IO was added.
+- Images are remotely loaded from Unsplash.
+
+
+HACKATHON EDITION — ROLE-SPECIFIC WORKSPACE UPGRADE
+- Admin, Provider and Customer dashboards now have distinct layouts, navigation, palettes and banner treatments.
+- Admin: platform overview, booking search/status filters, provider verification, customer directory, catalogue create/edit/pause/reactivate, service/area insights and authenticated CSV export.
+- Provider: open request queue, assigned jobs, booking workflow, completed-job value ledger and provider verification document-link submission.
+- Customer: booking management, wallet top-up simulation, wallet payment for completed bookings, saved services and notification centre.
+- Added protected GET /api/admin/users for the admin customer directory.
+- Added protected GET /api/services/admin/all so Admin can manage paused services.
+- Existing MongoDB connection module and both .env files were not edited.
+- Validation: JSX and CSS parse checks pass; backend route syntax checks pass. Full Vite build was blocked by the archive containing Windows-only Rollup optional binaries in this Linux environment.

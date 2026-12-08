@@ -1,0 +1,26 @@
+SAHULAT UI + ADMIN ACCESS UPDATE
+
+WHAT CHANGED
+- Reworked login and registration screens with a premium responsive layout.
+- Login now has clear Customer, Provider and Admin sign-in tabs.
+- Admin signup was removed from the public registration selector. Admins use the protected Admin sign-in tab and an existing Admin account.
+- Added clear loading and error states to the sign-in form.
+- Admin booking rows now show created date/time, scheduled date/time (when provided), customer and service details, and available booking workflow actions.
+- Refined dashboard panels, metric cards, buttons and purple accent styling.
+- Sign out now removes only Sahulat's own localStorage keys instead of clearing all browser local storage.
+
+ADMIN SIGN-IN
+- Open /login and select the Admin tab.
+- Demo admin account: admin@sahulat.pk
+- Demo password: Sahulat@123
+- If the demo account does not exist in your database, run `npm run seed` once from the backend folder. The seed script creates it only if it is missing; it does not overwrite an existing account.
+
+DATABASE / ENV SAFETY
+- backend/.env was not edited.
+- frontend/.env was not edited.
+- MongoDB connection code and backend routes were not changed in this UI update.
+- Existing .env files must remain private. Do not replace the Atlas connection string.
+
+VALIDATION
+- Source edits and .env file hashes were checked.
+- A production Vite build could not be run in this environment because npm dependency installation timed out while reaching the package registry. Run `npm install` in frontend on your computer, then `npm run build` to verify locally.

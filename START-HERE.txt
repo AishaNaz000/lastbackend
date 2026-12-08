@@ -1,0 +1,40 @@
+SAHULAT — UPDATED PROJECT
+
+1) Extract this ZIP. The folder is now a single Sahulat_OneApp_MERN folder (no double nested folder).
+2) Open two terminals inside Sahulat_OneApp_MERN.
+3) Backend terminal:
+   cd backend
+   npm install
+   npm run seed
+   npm run dev
+4) Frontend terminal:
+   cd frontend
+   npm install
+   npm run dev
+5) Open http://localhost:5173
+
+IMPORTANT:
+- Your existing backend/.env and frontend/.env are preserved. Do NOT replace the MongoDB Atlas connection string.
+- Keep .env files private. Do not upload them to GitHub or share them publicly.
+- Run npm run seed once to add the expanded 24-service catalogue to MongoDB. Existing records are not deleted.
+- The dashboard refreshes booking status using polling. Socket.IO is not included in this version.
+- Wallet transactions are simulated, not real payments.
+- Service card photos load from Unsplash and need an internet connection.
+
+Demo password: Sahulat@123
+Customer: customer@sahulat.pk
+Provider: provider@sahulat.pk
+Admin: admin@sahulat.pk
+
+For Admin sign-in, open /login and select the Admin tab. Admin signup is intentionally not public; use the existing admin account. If it is missing, run `npm run seed` once from backend.
+
+Set ADMIN_INVITE_CODE in the existing backend/.env before registering another Admin.
+
+
+HACKATHON ROLE DASHBOARDS:
+- Admin: Overview, bookings, provider verification, customer directory, service catalogue editor, insights, CSV export.
+- Provider: Request queue, job workflow, earnings history, verification profile.
+- Customer: Bookings, wallet, wallet payment for completed services, saved services and notifications.
+- Each role has its own responsive theme and dashboard navigation.
+
+The backend/frontend .env files and database connection settings were not changed.

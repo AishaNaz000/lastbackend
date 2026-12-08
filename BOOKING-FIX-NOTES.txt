@@ -1,0 +1,21 @@
+SAHULAT BOOKING REQUEST FIX
+
+What changed:
+- Customer booking requests are saved with status Requested and remain unassigned until claimed.
+- Verified providers now have an Available requests section in their dashboard.
+- Providers can accept an unassigned request; the backend claims it atomically so two providers cannot accept the same request.
+- Accepted requests move into that provider's Your bookings list.
+- Customers see their own requests in their dashboard; admins see all bookings in Booking overview.
+- Customer notifications are created when a provider accepts a booking and when its status changes.
+- Dashboard refreshes the signed-in user's profile from /auth/me so provider verification status updates without stale local profile data.
+
+Run:
+1. Keep your existing backend/.env and frontend/.env values.
+2. In backend: npm install && npm run dev
+3. In frontend: npm install && npm run dev
+4. Register/login as a Customer and create a booking.
+5. Verify a Provider account from the Admin dashboard.
+6. Login as that Provider and open Dashboard > Available requests > Accept request.
+7. The booking will appear under Provider > Your bookings and Customer > Your bookings.
+
+Existing MongoDB connection settings are preserved. Do not share your .env publicly.
